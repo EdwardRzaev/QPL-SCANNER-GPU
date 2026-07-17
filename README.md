@@ -105,8 +105,21 @@ radius, and group structure.
   N = 228031 (130 tight values, max 635) matches the cyclic part of the result
   exactly.
 
-`results/full_run_e1_54.txt` contains the complete log of the classification run
-(e = 1..54, 31 minutes of GPU time, funnel telemetry for every shell).
+## Data
+
+- `results/full_run_e1_54.txt` — complete log of the classification run
+  (e = 1..54, 31 minutes of GPU time): funnel telemetry for every shell and
+  one line per code found (basis, determinant, lambda_1, covering radius,
+  group structure).
+- `results/all-circulants-linear-lee-codes-k3.csv` — census of all tight
+  degree-6 circulant graphs `C(N; s1, s2, s3)`, i.e. the cyclic realizations
+  of the codes: generators, diameter, average shortest path length (equal to
+  the Moore bound), edge count. 130 values of N, from `C(7; 1,2,3)` (the
+  complete graph K7, the perfect Golomb–Welch code) up to N = 635. These
+  graphs are ready to use as network-on-chip topologies; by the theorem
+  above, the list is complete and no larger tight degree-6 circulant exists.
+  The three counterexample values N = 144, 189, 280 are absent by design:
+  they admit no cyclic realization.
 
 ## Reference
 
